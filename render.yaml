@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: campus-lost-found-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    envVars:
+      - key: dbs_url
+        sync: false
+      - key: jwt_secret
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false
